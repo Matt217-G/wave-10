@@ -22,7 +22,23 @@
 //   isStudent   → true or false
 //
 // Log all four to the console.
+   
+    const fullName = "Matthew Gutierrez"; // I choose const because i will most likely not change mu name in a personal profile
 
+      console. log(fullName)
+    
+    let age = 24; // My age changes, and maybe auto updates in profile
+
+     console.log(age)
+    
+     let city = "New Braunfels"; // choose let because i could move to different city
+
+      console.log(city)
+    let isStudent = true; // i choose let because student status could change.
+       console.log(isStudent)
+
+
+    
 // ----------------------------------------------------------
 // TASK 2 — Update what can change
 // ----------------------------------------------------------
@@ -32,6 +48,13 @@
 //
 // Then try to reassign fullName.
 // Read the error, then comment that line out.
+     city = "San Antonio";
+       isStudent = false;
+       console.log (city);
+         console.log(isStudent);
+
+    // fullName = "Matt G"; // error because fullName is a const and cannot be reassigned.
+
 
 // ----------------------------------------------------------
 // TASK 3 — Undefined in the wild
@@ -41,7 +64,10 @@
 //
 // Now assign it a movie title.
 // Log it again.
-
+      let favoriteMovie; 
+        console.log(favoriteMovie); // undefined because it has not been assigned yet
+         favoriteMovie = "Troy";
+          console.log(favoriteMovie);
 // ----------------------------------------------------------
 // TASK 4 — Build a product listing
 // ----------------------------------------------------------
@@ -55,6 +81,15 @@
 //
 // Log each variable on its own line.
 // Then log: productName + " by " + productBrand + " — $" + productPrice
+     const productName = "Super TCG Deck Builder"
+      const productBrand = "Super TCG"
+       const productPrice = 29.99
+        let inStock = true;
+         console.log(productName)
+          console.log(productBrand)
+           console.log(productPrice)
+            console.log(inStock)
+             console.log(productName + " by " + productBrand + " - $" + productPrice)
 
 // ----------------------------------------------------------
 // TASK 5 — Stock status update
@@ -66,7 +101,10 @@
 // Read the error and comment the line out.
 // Why did this fail but inStock worked?
 // Write your answer as a comment.
-
+   inStock = false
+    console.log("in Stock; " + inStock);
+    //  productName = "Ultra TCG Deck Builder"; // error because productName is a const and cannot be reassigned
+      // inStock worked because it is a let and can be reassigned.
 // ----------------------------------------------------------
 // TASK 6 — Fix the bad names
 // ----------------------------------------------------------
@@ -77,7 +115,14 @@
 //   my score      → fix it
 //   X             → rename to something descriptive, then declare it
 //   GaMeLeVeL     → fix the casing
-
+     let secondPlayer = "Matthias";
+      console.log(secondPlayer);
+     let myScore = 100;
+      console.log(myScore);
+     let playerOneScore = 150;
+      console.log(playerOneScore);
+      let gameLevel = 5;
+        console.log(gameLevel);
 // ----------------------------------------------------------
 // TASK 7 — Two-step declaration
 // ----------------------------------------------------------
@@ -91,6 +136,12 @@
 // Log it.
 //
 // You should see three console lines: undefined → 500 → 750
+  let highScore;
+    console.log(highScore);
+      highScore = 500;
+        console.log(highScore);
+      highScore = 750;  
+        console.log(highScore);
 
 // ----------------------------------------------------------
 // TASK 8 — Connect the variables
@@ -102,7 +153,10 @@
 //
 // Log: appName + " v" + version + " — built by " + authorName
 // Expected format: "TaskMaster v3 — built by [your name]"
-
+    const appName = "TaskMaster";
+    const version = 3;
+    const authorName = "Matthias Gutierrez"
+      console.log(appName + " v" + version + " - built by " + authorName);
 // ----------------------------------------------------------
 // ⭐ STRETCH GOAL
 // ----------------------------------------------------------
@@ -115,3 +169,8 @@
 // Then reassign currentYear... wait, can you? Why not?
 // Write the answer as a comment.
 // What keyword would you need if currentYear could change?
+    const startYear = 2020;
+    let currentYear = 2025;
+    let yearsRunning = currentYear - startYear; 
+      console.log(appName + " has been running for " + yearsRunning + " years.");
+    //  currentYear = 2026; // error because currentYear is a const, and you cannot reassign it. You need to change it to a let keyword

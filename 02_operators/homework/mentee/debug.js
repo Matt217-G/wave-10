@@ -12,14 +12,17 @@
 // This should calculate a 15% tip but the result is wrong.
 
 const billAmount = 80;
-const tipPercent = 15;
+const tipPercent = 0.15;
 const tipAmount  = billAmount % tipPercent;
 console.log("Tip: $" + tipAmount);
 
-// What's wrong ↓
+// What's wrong ↓ // its using % instead of * and changed 15 -- 0.15
 
 // Your fix ↓
-
+const billAmount = 80;
+const tipPercent = 0.15;
+const tipAmount  = billAmount * tipPercent;
+console.log("Tip: $" + tipAmount);
 
 // ----------------------------------------------------------
 // 🟡 DEBUG 2 — Medium
@@ -33,9 +36,14 @@ countdown -= 1;
 countdown -= 1;
 console.log("Countdown: " + countdown);
 
-// What's wrong ↓
+// What's wrong ↓ // countdown is a const. it needs to be a let keyword
 
 // Your fix ↓
+let countdown = 10;
+countdown -= 1;
+countdown -= 1;
+countdown -= 1;
+console.log("Countdown: " + countdown);
 
 
 // ----------------------------------------------------------
@@ -50,10 +58,15 @@ var username1 = "gamer99";
 var username2 = "Gamer99";
 console.log("Names match: " + (username1 == username2));
 
-// Logic bug ↓
+// Logic bug ↓ == should be === to check comparison 
 
-// Style issue 1 ↓
+// Style issue 1 ↓ // username1 is a var and should be a let
 
-// Style issue 2 ↓
+// Style issue 2 ↓ // username2 is a var and should be a let
 
 // Your fix ↓
+   let username1 = "gamer99";
+   let username2 = "Gamer99";
+     console.log("Names match: " + (username1 === username2));  
+
+    
