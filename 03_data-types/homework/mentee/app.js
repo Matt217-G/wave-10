@@ -13,7 +13,7 @@ console.log("=== DATA VALIDATOR — HOMEWORK ===\n");
 // ============================================================
 // TEST DATA — run your functions against these
 // ============================================================
-const testInputs = {
+ const testInputs = {
   validUsername: "alexdev",
   shortUsername: "al",
   longUsername: "this_username_is_way_too_long_for_our_system",
@@ -56,11 +56,17 @@ const testInputs = {
 // Test with all four username test inputs. Log each result.
 
 function isValidUsername(username) {
-  // your code here
+if(typeof username !== "string"){
+ return {valid: false}
+}
+if (username.length < 3){
+  
+}
+
 }
 
 console.log("--- Task 1: Username Validation ---");
-// your code here
+console.log(typeof(testInputs.validUsername))
 
 // ----------------------------------------------------------
 // TASK 2 — isValidEmail
@@ -85,11 +91,19 @@ console.log("--- Task 1: Username Validation ---");
 // Test with validEmail, noAtEmail, noDomainEmail.
 
 function isValidEmail(email) {
-  // your code here
+    const cleanEmail = 
+    email.trim().toLowerCase().split("@").indexof(".")
+    return `valid: ${cleanEmail}`;
+    
+     
+
+
 }
 
 console.log("\n--- Task 2: Email Validation ---");
 // your code here
+console.log(isValidEmail(includes("@"),testInputs.validEmail))
+console.log(isValidEmail(testInputs.noAtEmail))
 
 // ----------------------------------------------------------
 // TASK 3 — isValidAge
