@@ -28,7 +28,7 @@
      let HighScore = 850; // let because high score will change 
      let pointsPerKill = 25; // choose let because points per kill could change within game 
      let livesRemaining = 3; // let because that will change within the game
-      console.log (gameName + " Player: " + playerName )
+      console.log (gameName + " Player: " + playerName ) 
 // ----------------------------------------------------------
 // TASK 2 — Earn points
 // ----------------------------------------------------------

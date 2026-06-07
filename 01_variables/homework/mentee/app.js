@@ -35,7 +35,7 @@
 
       console.log(city)
     let isStudent = true; // i choose let because student status could change.
-       console.log(isStudent)
+       console.log(isStudent) 
 
 
     
