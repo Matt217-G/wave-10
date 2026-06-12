@@ -13,13 +13,15 @@
 // It only logs 1 through 9. What's wrong?
 
 for (let i = 1; i < 10; i++) {
-  console.log(i);
+  console.log(i);   
 }
 
-// What's wrong ↓
+// What's wrong ↓ // we need to use <=
 
 // Your fix ↓
-
+for (let i = 1; i <= 10; i++) {
+  console.log(i);
+}
 
 // ----------------------------------------------------------
 // 🟡 DEBUG 2 — Medium
@@ -33,10 +35,14 @@ for (let i = 1; i <= 5; i++) {
 }
 console.log("Sum: " + total);
 
-// What's wrong ↓
+// What's wrong ↓ //the let total needs to be declared outside the loop/ it needs to be before the loop starts
 
 // Your fix ↓
-
+let total = 0;
+for (let i = 1; i <= 5; i++) {
+  total += i;
+}
+console.log("Sum: " + total);
 
 // ----------------------------------------------------------
 // 🔴 DEBUG 3 — Hard
@@ -55,8 +61,16 @@ for (let i = 1; i <= 10; i++) {
 }
 console.log("Done!");
 
-// Bug 1 ↓
+// Bug 1 ↓ === 0 needs to be === 1 because we need a remainder of atleast 1 to prove it is a odd number
 
-// Bug 2 ↓
+// Bug 2 ↓  im assuming after fixing bug 1 the if / else statement shoul work now i think thats bug 2
 
 // Your fix ↓
+for (let i = 1; i <= 10; i++) {
+  if (i % 2 === 1) {
+    console.log(i);
+  } else {
+    continue;
+  }
+}
+console.log("Done!");
